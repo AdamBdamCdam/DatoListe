@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Dato Liste</string>
+    <string name="new_list">Ny Liste</string>
+    <string name="delete_button">Slet</string>
+    <string name="cheese_name">Osten\'s navn</string>
+    <string name="date">Dato</string>
+    <string name="add_cheese">Tilføj ost</string>
+    <string name="welcome">Velkommen til Dato Liste!</string>
+    <string name="description">Denne applikation har til formål at gøre det nemmere at lave Dato Liste. Lav en ny Dato Liste ved at trykke på "plus"-knappen i øverste højre hjørne</string>
+</resources>
